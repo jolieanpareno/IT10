@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Club</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="logo" href="#home">Anime Club</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#join">Join</a></li>
+      </ul>
+      <a class="join-button" href="#join">Join Us</a>
+    </nav>
+
+    <div class="welcome" id="home">
+      <h1>Welcome to Our Anime Club!</h1>
+      <p>Meet other anime fans and find your next favorite series.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We watch anime together, share recommendations, and talk about our favorite characters and stories.</p>
+    </section>
+
+    <section id="activities">
+      <h2>Our Activities</h2>
+      <nav class="carousel-links" aria-label="Choose an activity">
+        <a href="#watch-party">Watch Party</a>
+        <a href="#anime-talk">Anime Talk</a>
+        <a href="#fan-art">Fan Art</a>
+      </nav>
+
+      <div class="cards" tabindex="0" role="region" aria-label="Anime activities carousel">
+        <article class="activity-card" id="watch-party">
+          <h3>Watch Party</h3>
+          <p>Watch episodes of anime like Demon Slayer or Haikyu!! together.</p>
+        </article>
+
+        <article class="activity-card" id="anime-talk">
+          <h3>Anime Talk</h3>
+          <p>Share recommendations and discuss your favorite anime scenes.</p>
+        </article>
+
+        <article class="activity-card" id="fan-art">
+          <h3>Fan Art</h3>
+          <p>Draw your favorite anime characters and share your artwork with the club.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="join">
+      <h2>Join Our Anime Club</h2>
+      <p>Fill out this form if you want to join.</p>
+
+      <form action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Anime Club</p>
+  </footer>
+</body>
+</html>
