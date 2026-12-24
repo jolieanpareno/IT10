@@ -60,10 +60,9 @@ php artisan admin:grant
 
 ```bash
 npm run dev
-php artisan serve
 ```
 
-Open `http://localhost:8000/admin`.
+Open `http://127.0.0.1:8000/admin`.
 
 ## Automated Tests
 
