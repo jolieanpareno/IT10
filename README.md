@@ -45,6 +45,11 @@ Create an administrator account:
 php artisan make:filament-user
 ```
 
+A demo administrator is included in the local database:
+
+- Email: `admin@example.test`
+- Password: `CampusAdmin123!`
+
 Grant administrator access to an existing user:
 
 ```bash
